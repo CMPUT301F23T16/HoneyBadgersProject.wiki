@@ -1,6 +1,6 @@
 Welcome to the HoneyBadgersProject wiki!
 
-**Team Members:**
+# **Team Members:**
 
 **Project Part 2:**
 
