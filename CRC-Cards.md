@@ -25,8 +25,8 @@
 ## Scanner
 | Responsibilities                                                                                            | Collaborators     |
 |-------------------------------------------------------------------------------------------------------------|-------------------|
-|                 |                           |
-
+|Fetches data about all the list of items and its details contained in ItemDatabase   | ItemDatabase |
+| Identifies the serial number and barcode for an item    | Item |
 
 ## UserProfile
 | Responsibilities                                                                                            | Collaborators     |
