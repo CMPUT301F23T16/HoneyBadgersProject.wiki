@@ -8,6 +8,7 @@ Welcome to the HoneyBadgersProject wiki!
 * Fahrin Bushra - bushra1
 * Mohammad Shahriar Hossain - mhossai6
 ## Project Part 2:
+* ### CRC CARDS
 
 ## Project Part 3:
 
