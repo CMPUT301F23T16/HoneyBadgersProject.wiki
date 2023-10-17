@@ -4,11 +4,11 @@ Welcome to the HoneyBadgersProject wiki!
 | Name                       | ccid      | Github Username |
 |----------------------------|-----------|-----------------|
 | Srushti Gandhi             | skgandhi  | skgandhi165     | 
-| Toluwa Olugbade            | tolugbad  |                 | 
-| Prabhmehar Singh Kharbanda | prabhmeh  |                 | 
-| Aditya Goyal               | agoyal2   |                 | 
-| Fahrin Bushra              | bushra1   |                 | 
-| Mohammad Shahriar Hossain  | mhossai6  |                 | 
+| Toluwa Olugbade            | tolugbad  | macstudent1     | 
+| Prabhmehar Singh Kharbanda | prabhmeh  | PrabhmeharSingh | 
+| Aditya Goyal               | agoyal2   | Adi7000         | 
+| Fahrin Bushra              | bushra1   | Fahrin0802      | 
+| Mohammad Shahriar Hossain  | mhossai6  |hossain-shahriar | 
 
 ## Project Part 2:
 * #### CRC CARDS
