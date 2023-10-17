@@ -31,13 +31,14 @@
 ## UserProfile
 | Responsibilities                                                                                            | Collaborators     |
 |-------------------------------------------------------------------------------------------------------------|-------------------|
-|             |                           |
+|              |                           |
 
 
 ## Filter
 | Responsibilities                                                                                            | Collaborators     |
 |-------------------------------------------------------------------------------------------------------------|-------------------|
-|                              |                           |
+| Fetches data about all the list of items and its details contained in ItemDatabase   | ItemDatabase |
+| Allows the user to apply filter on the list of items    | ItemList |
 
 
 ## ItemDatabase
