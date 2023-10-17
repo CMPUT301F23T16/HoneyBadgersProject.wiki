@@ -11,7 +11,8 @@ Welcome to the HoneyBadgersProject wiki!
 | Mohammad Shahriar Hossain  | mhossai6  |hossain-shahriar | 
 
 ## Project Part 2:
-* #### CRC Cards
+* [CRC CARDS](https://github.com/CMPUT301F23T16/HoneyBadgersProject/wiki/CRC-Cards)
+
 
 ## Project Part 3:
 
