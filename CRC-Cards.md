@@ -47,8 +47,6 @@
 | Allows the user to apply a number of filters to the existing item list. Filters may be done according to item tags or details   ||
 | When filters are applied, only a subset of items (that match the filters) from the item list remain on display     | ItemList |
 
-###------###
-
 ## Item
 | Responsibilities                                                                                            | Collaborators     |
 |-------------------------------------------------------------------------------------------------------------|-------------------|
