@@ -1,11 +1,12 @@
 ## Item
 | Responsibilities                                                                                            | Collaborators     |
 |-------------------------------------------------------------------------------------------------------------|-------------------|
-| Stores a list of items and it's details in Firestore | ItemDatabase,<br> Photograph  |
+| Stores a list of items and its details (a date of purchase or acquisition, brief description, make, model,<br> serial number, estimated value, comment, photograph, tag, serial number) in Firestore | ItemDatabase,<br> Photograph  |
 | Retrieve the list of items and the details from Firestore | ItemDatabase |
 | Fetched the photograph of an item that is clicked or added by the user | Photograph   |
 | Attach photographs to Firestore records | ItemDatabase |
-| Attach tags to Firestore records | ItemDatabase,<br>Tag   |
+| Fetches the tag of an item added by the user | Tag |
+| Attach tags to Firestore records | ItemDatabase |
 | Delete an item from Firestore | ItemDatabase,<br> ItemList |
 | Retrieve serial number from the scanned image or barcode | Scanner |
 | Save the serial number for an item to Firestore | ItemDatabase |
