@@ -33,7 +33,9 @@
 ## Tag
 | Responsibilities                                                                                            | Collaborators     |
 |-------------------------------------------------------------------------------------------------------------|-------------------|
-|                        |                           |
+| Allows the user to define tags that can be used to categorize items | Item |
+| Stores the tag of an item entered by user to the Firestore | ItemDatabase |
+| Retrieve tags of any item from the Firestore | ItemDatabses |
 
 
 ## Scanner
@@ -45,7 +47,9 @@
 ## UserProfile
 | Responsibilities                                                                                            | Collaborators     |
 |-------------------------------------------------------------------------------------------------------------|-------------------|
-|              |                           |
+| Allows the user to make a profile and stores the information in Firestore | ItemDatabase |
+| Stores the list of items and its details for a user in Firestore | Item, ItemList |
+| Retrieve the user profile and the items and its details associated with the user | Item, ItemList, <br> ItemDatabase |
 
 
 ## Filter
