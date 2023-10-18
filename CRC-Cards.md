@@ -1,26 +1,33 @@
 ## Item
 | Responsibilities                                                                                            | Collaborators     |
 |-------------------------------------------------------------------------------------------------------------|-------------------|
-| Stores a list of items and it's details in Firestore | FirestoreDatabase,<br> Photograph  |
-| Retrieve the list of items and the details from Firestore | FirestoreDatabase |
-| Fetched the photograph of an item taht is clicked or added by the user | Photograph   |
-| Attach photographs to Firestore records | FirestoreDatabase |
-| Attach tags to Firestore records | FirestoreDatabase,<br>Tag   |
-| Delete an item from Firestore | FirestoreDatabase,<br> ItemList |
+| Stores a list of items and it's details in Firestore | ItemDatabase,<br> Photograph  |
+| Retrieve the list of items and the details from Firestore | ItemDatabase |
+| Fetched the photograph of an item that is clicked or added by the user | Photograph   |
+| Attach photographs to Firestore records | ItemDatabase |
+| Attach tags to Firestore records | ItemDatabase,<br>Tag   |
+| Delete an item from Firestore | ItemDatabase,<br> ItemList |
 | Retrieve serial number from the scanned image or barcode | Scanner |
-| Save the serial number for an item to Firestore | FirestoreDatabase |
+| Save the serial number for an item to Firestore | ItemDatabase |
 
 
 ## ItemList
 | Responsibilities                                                                                            | Collaborators     |
 |-------------------------------------------------------------------------------------------------------------|-------------------|
-|                      |     |
+| Fetched the list of items and its details from Firestore | ItemDatabase |
+| Allows the user to display a list of items from the Firestore | Item     |
+| Allows the user to delete a list of selected items in Firestore | Item |
+| Allows the user to sort the list of items on basis of date, description, make, estimated value or tags by <br> ascending or descending order | Item, Tag, <br> ItemDatabse     |
+| Allows the user to filter the list of item on basis of date, description keyword, make or tags | Item, Filter, Tag, <br> ItemDatabse     |
 
 
 ## Photograph
 | Responsibilities                                                                                            | Collaborators     |
 |-------------------------------------------------------------------------------------------------------------|-------------------|
-|                     |                           |
+| Allows the user to capture a photo or upload a photo of the item | Item |
+| Save the photographs of the item to the Firestore storage | ItemDatabase |
+| Retrieve the photograph of the item from the Firestore storage | ItemDatabase |
+| Allows the user to delete the photograph of the item | Item |
 
 
 ## Tag
