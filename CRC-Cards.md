@@ -17,6 +17,7 @@
 |-------------------------------------------------------------------------------------------------------------|-------------------|
 |Acts as the data model for items ||
 |Includes attributes such as a date of purchase or acquisition, brief description, make, model,<br> serial number, estimated value, comment, photograph, tag, serial number ||
+|Includes the identifier of the ser who created the item ||
 
 ## ItemDatabase
 | Responsibilities                                                                                            | Collaborators     |
