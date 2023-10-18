@@ -45,7 +45,7 @@
 | Responsibilities                                                                                            | Collaborators     |
 |-------------------------------------------------------------------------------------------------------------|-------------------|
 | Allows the user to apply a number of filters to the existing item list. Filters may be done according to item tags or details   ||
-| When filters are applied, only a subset of items (that match the filters) from the item list remain on display     | ItemList |
+| When filters are applied, only a subset of items (that match the filters) from the item list remain on display     | ItemListActivity |
 
 ## Item
 | Responsibilities                                                                                            | Collaborators     |
@@ -56,7 +56,7 @@
 | Attach photographs to Firestore records | ItemDatabase |
 | Fetches the tag of an item added by the user | Tag |
 | Attach tags to Firestore records | ItemDatabase |
-| Delete an item from Firestore | ItemDatabase,<br> ItemList |
+| Delete an item from Firestore | ItemDatabase,<br> ItemListActivity |
 | Retrieve serial number from the scanned image or barcode | Scanner |
 | Save the serial number for an item to Firestore | ItemDatabase |
 
