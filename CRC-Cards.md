@@ -3,7 +3,6 @@
 |-------------------------------------------------------------------------------------------------------------|-------------------|
 |Acts as the data model for users. ||
 |Includes user attributes such as username and password||
-|-------------------------------------------------------------------------------------------------------------|-------------------|
 
 ## UserDatabase
 | Responsibilities                                                                                            | Collaborators     |
@@ -22,11 +21,12 @@
 ## ItemDatabase
 | Responsibilities                                                                                            | Collaborators     |
 |-------------------------------------------------------------------------------------------------------------|-------------------|
-| Add an item to Firebase Firestore database |Item |
-| Retrieve item/list of items items from the database according to given parameters | Item |
-| Update the values of an item in the Firebase Firestore database | Item |
-| Delete an item in the Firebase Firestore database | Item |
+| Add an item to Firebase Firestore database | ItemModel |
+| Retrieve item/list of items from the database according to given parameters | ItemModel |
+| Update the values of an item in the Firebase Firestore database | ItemModel |
+| Delete an item in the Firebase Firestore database | ItemModel |
 
+###------###
 
 ## Item
 | Responsibilities                                                                                            | Collaborators     |
@@ -42,7 +42,7 @@
 | Save the serial number for an item to Firestore | ItemDatabase |
 
 
-## ItemList
+## ItemListActivity
 | Responsibilities                                                                                            | Collaborators     |
 |-------------------------------------------------------------------------------------------------------------|-------------------|
 | Fetched the list of items and its details from Firestore | ItemDatabase |
