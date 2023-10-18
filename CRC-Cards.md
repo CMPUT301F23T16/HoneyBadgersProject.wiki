@@ -12,17 +12,24 @@
 | Update the attribute of a user in the Firebase Firestore database | UserModel |
 | Delete a user from the database in the Firebase Firestore database | UserModel |
 
+## UserLoginActivity
+| Responsibilities                                                                                            | Collaborators     |
+|-------------------------------------------------------------------------------------------------------------|-------------------|
+|Acts as the landing page for the app ||
+|Enables the user to fill in Username and Password to log into their account|UserModel|
+|Matches user credentials with appropriate documents in the UserDatabase to authenticate the user and navigate them to their homapage|UserDatabase, UserModel|
+
 ## ItemModel
 | Responsibilities                                                                                            | Collaborators     |
 |-------------------------------------------------------------------------------------------------------------|-------------------|
 |Acts as the data model for items ||
 |Includes attributes such as a date of purchase or acquisition, brief description, make, model,<br> serial number, estimated value, comment, photograph, tag, serial number ||
-|Includes the identifier of the ser who created the item ||
+|Includes the identifier of the user who created the item ||
 
 ## ItemDatabase
 | Responsibilities                                                                                            | Collaborators     |
 |-------------------------------------------------------------------------------------------------------------|-------------------|
-| Add an item to Firebase Firestore database | ItemModel |
+| Add an item to Firebase Firestore database. Items will be added as a subdocument to the user | ItemModel |
 | Retrieve item/list of items from the database according to given parameters | ItemModel |
 | Update the values of an item in the Firebase Firestore database | ItemModel |
 | Delete an item in the Firebase Firestore database | ItemModel |
@@ -71,13 +78,6 @@
 |-------------------------------------------------------------------------------------------------------------|-------------------|
 |Fetches data about all the list of items and its details contained in ItemDatabase   | ItemDatabase |
 | Identifies the serial number and barcode for an item    | Item |
-
-## UserProfile
-| Responsibilities                                                                                            | Collaborators     |
-|-------------------------------------------------------------------------------------------------------------|-------------------|
-| Allows the user to make a profile and stores the information in Firestore | ItemDatabase |
-| Stores the list of items and its details for a user in Firestore | Item, ItemList |
-| Retrieve the user profile and the items and its details associated with the user | Item, ItemList, <br> ItemDatabase |
 
 
 ## FilterFragment
