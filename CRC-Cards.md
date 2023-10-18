@@ -31,7 +31,7 @@
 | Responsibilities                                                                                            | Collaborators     |
 |-------------------------------------------------------------------------------------------------------------|-------------------|
 | Displays a the list of items of the owner. Retrieves the list from ItemDatabase | ItemModel, <br> ItemDatabase |
-| Allows the user to sort the list of items on basis of date, description, make, estimated value or tags by <br> ascending or descending order | ItemModel, Tag, <br> ItemDatabse     |
+| Allows the user to sort the list of items on basis of date, description, make, estimated value or tags by ascending or descending order | ItemModel, Tag, <br> ItemDatabse     |
 | Allows the user to filter the list of item on basis of date, description keyword, make or tags | ItemModel, FilterFragment, Tag, <br> ItemDatabse |     
 
 ###------###
