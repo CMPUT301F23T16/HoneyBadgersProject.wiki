@@ -41,6 +41,12 @@
 | Allows the user to sort the list of items on basis of date, description, make, estimated value or tags by ascending or descending order | ItemModel, Tag, <br> ItemDatabse     |
 | Allows the user to filter the list of items (maybe on basis of date, description keyword, make or tags) | ItemModel, FilterFragment, Tag, <br> ItemDatabse |     
 
+## FilterFragment
+| Responsibilities                                                                                            | Collaborators     |
+|-------------------------------------------------------------------------------------------------------------|-------------------|
+| Allows the user to apply a number of filters to the existing item list. Filters may be done according to item tags or details   ||
+| When filters are applied, only a subset of items (that match the filters) from the item list remain on display     | ItemList |
+
 ###------###
 
 ## Item
@@ -78,10 +84,3 @@
 |-------------------------------------------------------------------------------------------------------------|-------------------|
 |Fetches data about all the list of items and its details contained in ItemDatabase   | ItemDatabase |
 | Identifies the serial number and barcode for an item    | Item |
-
-
-## FilterFragment
-| Responsibilities                                                                                            | Collaborators     |
-|-------------------------------------------------------------------------------------------------------------|-------------------|
-| Allows the user to apply a number of filters to the existing item list. Filters may be done according to item tags or details   ||
-| When filters are applied, only a subset of items (that match the filters) from the item list remain on display     | ItemList |
