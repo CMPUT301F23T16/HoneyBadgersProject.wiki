@@ -1,3 +1,33 @@
+## UserModel
+| Responsibilities                                                                                            | Collaborators     |
+|-------------------------------------------------------------------------------------------------------------|-------------------|
+|Acts as the data model for users. ||
+|Includes user attributes such as username and password||
+|-------------------------------------------------------------------------------------------------------------|-------------------|
+
+## UserDatabase
+| Responsibilities                                                                                            | Collaborators     |
+|-------------------------------------------------------------------------------------------------------------|-------------------|
+| Add a User to Firebase Firestore database | UserModel |
+| Retrieve a user's details from the database according to given parameters | UserModel |
+| Update the attribute of a user in the Firebase Firestore database | UserModel |
+| Delete a user from the database in the Firebase Firestore database | UserModel |
+
+## ItemModel
+| Responsibilities                                                                                            | Collaborators     |
+|-------------------------------------------------------------------------------------------------------------|-------------------|
+|Acts as the data model for items ||
+|Includes attributes such as a date of purchase or acquisition, brief description, make, model,<br> serial number, estimated value, comment, photograph, tag, serial number ||
+
+## ItemDatabase
+| Responsibilities                                                                                            | Collaborators     |
+|-------------------------------------------------------------------------------------------------------------|-------------------|
+| Add an item to Firebase Firestore database |Item |
+| Retrieve item/list of items items from the database according to given parameters | Item |
+| Update the values of an item in the Firebase Firestore database | Item |
+| Delete an item in the Firebase Firestore database | Item |
+
+
 ## Item
 | Responsibilities                                                                                            | Collaborators     |
 |-------------------------------------------------------------------------------------------------------------|-------------------|
@@ -53,17 +83,8 @@
 | Retrieve the user profile and the items and its details associated with the user | Item, ItemList, <br> ItemDatabase |
 
 
-## Filter
+## FilterFragment
 | Responsibilities                                                                                            | Collaborators     |
 |-------------------------------------------------------------------------------------------------------------|-------------------|
-| Fetches data about all the list of items and its details contained in ItemDatabase   | ItemDatabase |
-| Allows the user to apply filter on the list of items    | ItemList |
-
-
-## ItemDatabase
-| Responsibilities                                                                                            | Collaborators     |
-|-------------------------------------------------------------------------------------------------------------|-------------------|
-| Create a new item with a brief description, with a date of purchase or acquisition, brief description, make,<br> model, serial number, estimated value, and comment in the Firebase Firestore database|                           |
-| Read the values of an item in the Firebase Firestore database |  |
-| Update the values of an item in the Firebase Firestore database | |
-| Delete an item in the Firebase Firestore database |     |
+| Allows the user to apply a number of filters to the existing item list. Filters may be done according to item tags or details   ||
+| When filters are applied, only a subset of items (that match the filters) from the item list remain on display     | ItemList |
