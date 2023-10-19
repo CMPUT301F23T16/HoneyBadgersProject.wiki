@@ -7,10 +7,7 @@
 ## UserDatabase
 | Responsibilities                                                                                            | Collaborators     |
 |-------------------------------------------------------------------------------------------------------------|-------------------|
-| Add a User to Firebase Firestore database                
-- jhjhjjhjh
-- jijkjkjk
-- kjkjkjk| UserModel |
+| Add a User to Firebase Firestore database                | UserModel |
 | Retrieve a user's details from the database according to given parameters | UserModel |
 | Update the attribute of a user in the Firebase Firestore database | UserModel |
 | Delete a user from the database in the Firebase Firestore database | UserModel |
@@ -43,7 +40,7 @@
 | Displays a the list of items of the owner. Retrieves the list from ItemDatabase | ItemModel, <br> ItemDatabase |
 | Allows the user to sort the list of items on basis of date, description, make, estimated value or tags by ascending or descending order | ItemModel, Tag, <br> ItemDatabse     |
 | Allows the user to filter the list of items (maybe on basis of date, description keyword, make or tags) | ItemModel, FilterFragment, Tag, <br> ItemDatabse |     
-Long press on an item,will allow selection of multiple items and addition of tags
+| Long press on an item will show checkboxes beside each item on the list. Multiple items can be selected. After selection, tags can be added to them or they could be deleted by pressing on the AddTag button or the Delete button respectively ||
 
 
 ## FilterFragment
@@ -54,23 +51,27 @@ Long press on an item,will allow selection of multiple items and addition of tag
 | When filters are applied, only a subset of items (that match the filters) from the item list remain on display     | ItemListActivity |
 
 ## SortFragment
-Fragment appears when the sort button is pressed on item list activity. 
-Gives the user the option to sort according to tags or other details of the items on the item list
+| Responsibilities                                                                                            | Collaborators     |
+|-------------------------------------------------------------------------------------------------------------|-------------------|
+| Fragment appears when the sort button is pressed on item list activity. ||
+| Gives the user the option to sort according to tags or other details of the items on the item list.||
 
 
-EditItemFragment
-Fragment shows up when an item is clicked on the item list activity
-Fragment shows item picture, description, date, associated tags, and other attributes of the item. These attributes will be editable
-Fragment will have a camera and a gallery button which will allow the user to attach new or exiting pictures to the item
-Fragment will have a scanner button which will allow extraction of item's description from the item's barcode (which likely exists on the item's picture)
-Fragment will have a search box to search for existing tags. It will also have a button for creation of new tags. Selected or created tags can be assigned to this item 
+## EditItemFragment
+| Responsibilities                                                                                            | Collaborators     |
+|-------------------------------------------------------------------------------------------------------------|-------------------|
+| The fragment shows up when an item is clicked on the item list activity
+| Fragment shows item picture, description, date, associated tags, and other attributes of the item. These attributes will be editable||
+| Fragment will have a camera and a gallery button which will allow the user to attach new or exiting pictures to the item.||
+| Fragment will have a scanner button which will allow extraction of item's description from the item's barcode (which likely exists on the item's picture)|ItemListActivity, ItemModel, ItemDatabase, Scanner|
+| Fragment will have a search box to search for existing tags. It will also have a button for creation of new tags. Selected or created tags can be assigned to this item  ||
 
-AddItemFragment
-Fragment appears when the add button is pressed on ItemListActivity
-Fragment has all fields which are available on the EditFragmentsActivity
-After filling the required fields, if the user presses confirm, a new item will be created and added to the user's ItemDatabase
-
-
+## AddItemFragment
+| Responsibilities                                                                                            | Collaborators     |
+|-------------------------------------------------------------------------------------------------------------|-------------------|
+| Fragment appears when the add button is pressed on ItemListActivity. ||
+| Fragment has all fields which are available on the EditItemFragments. |ItemListActivity, ItemModel, ItemDatabase, Scanner|
+| After filling the required fields, if the user presses confirm, a new item will be created and added to the user's ItemDatabase
 
 
 ## Scanner
