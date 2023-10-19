@@ -106,11 +106,4 @@
 | Allows the user to delete the photograph of the item | Item |
 
 
-## Tag
-| Responsibilities                                                                                            | Collaborators     |
-|-------------------------------------------------------------------------------------------------------------|-------------------|
-| Allows the user to define tags that can be used to categorize items | Item |
-| Stores the tag of an item entered by user to the Firestore | ItemDatabase |
-| Retrieve tags of any item from the Firestore | ItemDatabses |
-
 
