@@ -82,3 +82,5 @@ As an owner, I want help to specify the description for an item by automatically
 
 **US 06.01.01:**
 As a user, I want a profile with a unique username.
+
+[Link to Project Backlog](https://github.com/CMPUT301F23T16/HoneyBadgersProject/projects?query=is%3Aopen)
