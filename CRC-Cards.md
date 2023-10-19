@@ -76,10 +76,9 @@ After filling the required fields, if the user presses confirm, a new item will 
 ## Scanner
 | Responsibilities                                                                                            | Collaborators     |
 |-------------------------------------------------------------------------------------------------------------|-------------------|
-| This class enables extraction of a barcode from a picture
-This class enables extraction of description from a barcode
-Class will be used to get an items description from its barcode (which will exist on the item's picture) when the user presses the extract button on the AddItemFragment or the EditItemFragment after uploading the item's picture.   | ItemDatabase |
-| Identifies the serial number and barcode for an item    | Item |
+| - This class enables extraction of a barcode from a picture.           |  |
+| - This class enables extraction of description from a barcode ||
+| - Class will be used to get an items description from its barcode (which will exist on the item's picture) when the user presses the extract button on the AddItemFragment or the EditItemFragment after uploading the item's picture.   | Item, EditItemFragment, AddItemFragment |
 
 
 #################################################################
