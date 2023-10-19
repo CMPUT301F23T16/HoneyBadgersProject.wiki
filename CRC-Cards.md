@@ -7,7 +7,10 @@
 ## UserDatabase
 | Responsibilities                                                                                            | Collaborators     |
 |-------------------------------------------------------------------------------------------------------------|-------------------|
-| Add a User to Firebase Firestore database | UserModel |
+| Add a User to Firebase Firestore database                
+- jhjhjjhjh
+- jijkjkjk
+- kjkjkjk| UserModel |
 | Retrieve a user's details from the database according to given parameters | UserModel |
 | Update the attribute of a user in the Firebase Firestore database | UserModel |
 | Delete a user from the database in the Firebase Firestore database | UserModel |
@@ -40,12 +43,46 @@
 | Displays a the list of items of the owner. Retrieves the list from ItemDatabase | ItemModel, <br> ItemDatabase |
 | Allows the user to sort the list of items on basis of date, description, make, estimated value or tags by ascending or descending order | ItemModel, Tag, <br> ItemDatabse     |
 | Allows the user to filter the list of items (maybe on basis of date, description keyword, make or tags) | ItemModel, FilterFragment, Tag, <br> ItemDatabse |     
+Long press on an item,will allow selection of multiple items and addition of tags
+
 
 ## FilterFragment
 | Responsibilities                                                                                            | Collaborators     |
 |-------------------------------------------------------------------------------------------------------------|-------------------|
-| Allows the user to apply a number of filters to the existing item list. Filters may be done according to item tags or details   ||
+| Fragment appears when the filter button is pressed on the item list activity
+|Allows the user to apply a number of filters to the existing item list. Filters may be done according to item tags or other attributes of the item   
 | When filters are applied, only a subset of items (that match the filters) from the item list remain on display     | ItemListActivity |
+
+## SortFragment
+Fragment appears when the sort button is pressed on item list activity. 
+Gives the user the option to sort according to tags or other details of the items on the item list
+
+
+EditItemFragment
+Fragment shows up when an item is clicked on the item list activity
+Fragment shows item picture, description, date, associated tags, and other attributes of the item. These attributes will be editable
+Fragment will have a camera and a gallery button which will allow the user to attach new or exiting pictures to the item
+Fragment will have a scanner button which will allow extraction of item's description from the item's barcode (which likely exists on the item's picture)
+Fragment will have a search box to search for existing tags. It will also have a button for creation of new tags. Selected or created tags can be assigned to this item 
+
+AddItemFragment
+Fragment appears when the add button is pressed on ItemListActivity
+Fragment has all fields which are available on the EditFragmentsActivity
+After filling the required fields, if the user presses confirm, a new item will be created and added to the user's ItemDatabase
+
+
+
+
+## Scanner
+| Responsibilities                                                                                            | Collaborators     |
+|-------------------------------------------------------------------------------------------------------------|-------------------|
+| This class enables extraction of a barcode from a picture
+This class enables extraction of description from a barcode
+Class will be used to get an items description from its barcode (which will exist on the item's picture) when the user presses the extract button on the AddItemFragment or the EditItemFragment after uploading the item's picture.   | ItemDatabase |
+| Identifies the serial number and barcode for an item    | Item |
+
+
+#################################################################
 
 ## Item
 | Responsibilities                                                                                            | Collaborators     |
@@ -77,8 +114,3 @@
 | Retrieve tags of any item from the Firestore | ItemDatabses |
 
 
-## Scanner
-| Responsibilities                                                                                            | Collaborators     |
-|-------------------------------------------------------------------------------------------------------------|-------------------|
-|Fetches data about all the list of items and its details contained in ItemDatabase   | ItemDatabase |
-| Identifies the serial number and barcode for an item    | Item |
