@@ -38,7 +38,7 @@
 | Responsibilities                                                                                            | Collaborators     |
 |-------------------------------------------------------------------------------------------------------------|-------------------|
 | Displays a the list of items of the owner. Retrieves the list from ItemDatabase | ItemModel, <br> ItemDatabase, Tag |
-| Allows the user to sort the list of items on basis of date, description, make, estimated value or tags by ascending or descending order | ItemModel, Tag, <br> ItemDatabse     |
+| Allows the user to sort the list of items on basis of date, description, make, estimated value or tags by ascending or descending order | ItemModel, Tag, <br> ItemDatabse, SortFragment     |
 | Allows the user to filter the list of items (maybe on basis of date, description keyword, make or tags) | ItemModel, FilterFragment, Tag, <br> ItemDatabse |     
 | Long press on an item will show checkboxes beside each item on the list. Multiple items can be selected. After selection, tags can be added to them or they could be deleted by pressing on the AddTag button or the Delete button respectively ||
 
@@ -60,7 +60,7 @@
 ## EditItemFragment
 | Responsibilities                                                                                            | Collaborators     |
 |-------------------------------------------------------------------------------------------------------------|-------------------|
-| The fragment shows up when an item is clicked on the item list activity
+| The fragment shows up when an item is clicked on the item list activity||
 | Fragment shows item picture, description, date, associated tags, and other attributes of the item. These attributes will be editable||
 | Fragment will have a camera and a gallery button which will allow the user to attach new or exiting pictures to the item.||
 | Fragment will have a scanner button which will allow extraction of item's description from the item's barcode (which exists on the item's picture)|ItemListActivity, ItemModel, ItemDatabase, Scanner|
