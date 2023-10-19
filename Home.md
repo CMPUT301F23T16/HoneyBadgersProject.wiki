@@ -11,8 +11,8 @@ Welcome to the HoneyBadgersProject wiki!
 | Mohammad Shahriar Hossain  | mhossai6  |hossain-shahriar | 
 
 ## Project Part 2:
-* [Backlog - List of User Stories](https://github.com/CMPUT301F23T16/HoneyBadgersProject/wiki/Project-Backlog)
-* [CRC CARDS](https://github.com/CMPUT301F23T16/HoneyBadgersProject/wiki/CRC-Cards)
+* ### [Backlog - List of User Stories](https://github.com/CMPUT301F23T16/HoneyBadgersProject/wiki/Project-Backlog)
+* ### [CRC CARDS](https://github.com/CMPUT301F23T16/HoneyBadgersProject/wiki/CRC-Cards)
 
 
 ## Project Part 3:
