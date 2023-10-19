@@ -17,7 +17,7 @@
 |-------------------------------------------------------------------------------------------------------------|-------------------|
 |Acts as the landing page for the app ||
 |Enables the user to fill in Username and Password to log into their account||
-|Matches user credentials with appropriate documents in the UserDatabase to authenticate the user and navigate them to their homapage|UserDatabase, UserModel|
+|Matches user credentials with appropriate documents in the UserDatabase to authenticate the user and navigate them to their homapage|UserDatabase, UserModel, ItemListActivity|
 
 ## ItemModel
 | Responsibilities                                                                                            | Collaborators     |
@@ -29,7 +29,7 @@
 ## ItemDatabase
 | Responsibilities                                                                                            | Collaborators     |
 |-------------------------------------------------------------------------------------------------------------|-------------------|
-| Add an item to Firebase Firestore database. Items will be added as a subdocument to the user | |
+| Add an item to Firebase Firestore database. Items will be added as a subdocument to the user | ItemModel|
 | Retrieve item/list of items from the database according to given parameters | |
 | Update the values of an item in the Firebase Firestore database | |
 | Delete an item in the Firebase Firestore database | ItemModel |
@@ -38,22 +38,22 @@
 | Responsibilities                                                                                            | Collaborators     |
 |-------------------------------------------------------------------------------------------------------------|-------------------|
 | Displays a the list of items of the owner. Retrieves the list from ItemDatabase | ItemModel, <br> ItemDatabase, Tag |
-| Allows the user to sort the list of items on basis of date, description, make, estimated value or tags by ascending or descending order | ItemModel, Tag, <br> ItemDatabse, SortFragment     |
-| Allows the user to filter the list of items (maybe on basis of date, description keyword, make or tags) | ItemModel, FilterFragment, Tag, <br> ItemDatabse |     
+| Allows the user to sort the list of items on basis of date, description, make, estimated value or tags by ascending or descending order | SortFragment     |
+| Allows the user to filter the list of items (maybe on basis of date, description keyword, make or tags) |FilterFragment, Tag|     
 | Long press on an item will show checkboxes beside each item on the list. Multiple items can be selected. After selection, tags can be added to them or they could be deleted by pressing on the AddTag button or the Delete button respectively ||
 
 
 ## FilterFragment
 | Responsibilities                                                                                            | Collaborators     |
 |-------------------------------------------------------------------------------------------------------------|-------------------|
-| Fragment appears when the filter button is pressed on the item list activity
-|Allows the user to apply a number of filters to the existing item list. Filters may be done according to item tags or other attributes of the item   
+| Fragment appears when the filter button is pressed on the item list activity ||
+|Allows the user to apply a number of filters to the existing item list. Filters may be done according to item tags or other attributes of the item   ||
 | When filters are applied, only a subset of items (that match the filters) from the item list remain on display     | ItemModel, ItemListActivity |
 
 ## SortFragment
 | Responsibilities                                                                                            | Collaborators     |
 |-------------------------------------------------------------------------------------------------------------|-------------------|
-| Fragment appears when the sort button is pressed on item list activity. ||
+| Fragment appears when the sort button is pressed on item list activity. |ItemModel, ItemListActivity|
 | Gives the user the option to sort according to tags or other details of the items on the item list.||
 
 
@@ -61,8 +61,8 @@
 | Responsibilities                                                                                            | Collaborators     |
 |-------------------------------------------------------------------------------------------------------------|-------------------|
 | The fragment shows up when an item is clicked on the item list activity||
-| Fragment shows item picture, description, date, associated tags, and other attributes of the item. These attributes will be editable||
-| Fragment will have a camera and a gallery button which will allow the user to attach new or exiting pictures to the item.||
+| Fragment shows item picture, description, date, associated tags, and other attributes of the item. These attributes will be editable|ItemModel|
+| Fragment will have a camera and a gallery button which will allow the user to attach new or exiting pictures to the item.|Photograph|
 | Fragment will have a scanner button which will allow extraction of item's description from the item's barcode (which exists on the item's picture)|ItemListActivity, ItemModel, ItemDatabase, Scanner|
 | Fragment will have a search box to search for existing tags. It will also have a button for creation of new tags. Selected or created tags can be assigned to this item  ||
 
@@ -79,7 +79,7 @@
 |-------------------------------------------------------------------------------------------------------------|-------------------|
 | This class enables extraction of a barcode from a picture.           |  |
 | It also enables extraction of description from a barcode ||
-| Methods from this class will be used to get an items description from its barcode (which will exist on the item's picture) when the user presses the extract button on the AddItemFragment or the EditItemFragment after uploading the item's picture.   | Item, EditItemFragment, AddItemFragment |
+| Methods from this class will be used to get an items description from its barcode (which will exist on the item's picture) when the user presses the extract button on the AddItemFragment or the EditItemFragment after uploading the item's picture.   | |
 
 
 #################################################################
