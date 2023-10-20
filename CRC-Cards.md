@@ -77,25 +77,20 @@
 ## Scanner
 | Responsibilities                                                                                            | Collaborators     |
 |-------------------------------------------------------------------------------------------------------------|-------------------|
-| This class enables extraction of a barcode from a picture.           |  |
+| This class enables the extraction of a barcode from a picture.           |  |
 | It also enables extraction of description from a barcode ||
 | Methods from this class will be used to get an items description from its barcode (which will exist on the item's picture) when the user presses the extract button on the AddItemFragment or the EditItemFragment after uploading the item's picture.   | |
+
+## UserInfoFragment
+| Responsibilities                                                                                            | Collaborators     |
+|-------------------------------------------------------------------------------------------------------------|-------------------|
+| This fragment will show up when the user clicks onthe Button on the upper right corner of ItemListActivity         | ItemListActivity, UserModel, SortAndFilter  |
+| It will show the Information of the user, such as username and ID ||
+| This Fragment will also have a button "Sort & Filter," which will give the user the option to Filter and Sort the item list based on different options ||
 
 
 #################################################################
 
-## Item
-| Responsibilities                                                                                            | Collaborators     |
-|-------------------------------------------------------------------------------------------------------------|-------------------|
-| Stores a list of items and its details (a date of purchase or acquisition, brief description, make, model,<br> serial number, estimated value, comment, photograph, tag, serial number) in Firestore | ItemDatabase,<br> Photograph  |
-| Retrieve the list of items and the details from Firestore | ItemDatabase |
-| Fetched the photograph of an item that is clicked or added by the user | Photograph   |
-| Attach photographs to Firestore records | ItemDatabase |
-| Fetches the tag of an item added by the user | Tag |
-| Attach tags to Firestore records | ItemDatabase |
-| Delete an item from Firestore | ItemDatabase,<br> ItemListActivity |
-| Retrieve serial number from the scanned image or barcode | Scanner |
-| Save the serial number for an item to Firestore | ItemDatabase |
 
 ## Photograph
 | Responsibilities                                                                                            | Collaborators     |
