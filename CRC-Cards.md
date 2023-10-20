@@ -19,11 +19,17 @@
 |Enables the user to fill in Username and Password to log into their account||
 |Matches user credentials with appropriate documents in the UserDatabase to authenticate the user and navigate them to their homapage|UserDatabase, UserModel, ItemListActivity|
 
+## UserSignupActivity
+| Responsibilities                                                                                            | Collaborators     |
+|-------------------------------------------------------------------------------------------------------------|-------------------|
+| This Activity starts when the user presses the Signup button on the UserLoginActivity | UserLoginActivity, UserModel, UserDatabase|
+| It allows the user to create an account on the app by inputting their name, desired password, email, and date of birth||
+
 ## ItemModel
 | Responsibilities                                                                                            | Collaborators     |
 |-------------------------------------------------------------------------------------------------------------|-------------------|
-|Acts as the data model for items ||
-|Includes attributes such as a date of purchase or acquisition, brief description, make, model,<br> serial number, estimated value, comment, photograph, tag, serial number ||
+| Acts as the data model for items ||
+| Includes attributes such as date of purchase or acquisition, brief description, make, model,<br> serial number, estimated value, comment, photograph, tag, serial number ||
 |Includes the identifier of the user who created the item ||
 
 ## ItemDatabase
