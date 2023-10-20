@@ -1,3 +1,5 @@
+## Descriptions
+
 ![User Interface Mockups (9)](https://github.com/CMPUT301F23T16/HoneyBadgersProject/assets/93460958/8be34968-0daa-46c3-9172-7cb83fbfb691)
 ![User Interface Mockups (8)](https://github.com/CMPUT301F23T16/HoneyBadgersProject/assets/93460958/6b7ee4ea-ccf4-437f-98c6-c2389026c532)
 ![User Interface Mockups (7)](https://github.com/CMPUT301F23T16/HoneyBadgersProject/assets/93460958/048c3130-3382-4d8e-9508-daa9b156821c)
