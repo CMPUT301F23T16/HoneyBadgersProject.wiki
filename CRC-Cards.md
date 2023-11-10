@@ -1,7 +1,5 @@
 ![](https://github.com/CMPUT301F23T16/HoneyBadgersProject/blob/main/doc/mdownimages/Screenshot%20(31).png)
-![](https://github.com/CMPUT301F23T16/HoneyBadgersProject/blob/main/doc/mdownimages/Screenshot%20(32).png)
-![](https://github.com/CMPUT301F23T16/HoneyBadgersProject/blob/main/doc/mdownimages/Screenshot%20(33).png)
-![](https://github.com/CMPUT301F23T16/HoneyBadgersProject/blob/main/doc/mdownimages/Screenshot%20(34).png)
-![](https://github.com/CMPUT301F23T16/HoneyBadgersProject/blob/main/doc/mdownimages/Screenshot%20(35).png)
-![](https://github.com/CMPUT301F23T16/HoneyBadgersProject/blob/main/doc/mdownimages/Screenshot%20(36).png)
-![](https://github.com/CMPUT301F23T16/HoneyBadgersProject/blob/main/doc/mdownimages/Screenshot%20(37).png)
+![](https://github.com/CMPUT301F23T16/HoneyBadgersProject/blob/main/doc/mdownimages/Screenshot%202023-11-11%20023833.png)
+![](https://github.com/CMPUT301F23T16/HoneyBadgersProject/blob/main/doc/mdownimages/Screenshot%202023-11-11%20023857.png)
+![](https://github.com/CMPUT301F23T16/HoneyBadgersProject/blob/main/doc/mdownimages/Screenshot%202023-11-11%20023920.png)
+
