@@ -1,4 +1,4 @@
-![UI-projectPart2](https://github.com/CMPUT301F23T16/HoneyBadgersProject/assets/122934894/9787a96e-c19d-4570-8d19-43842813d23c)
+![UI](https://github.com/CMPUT301F23T16/HoneyBadgersProject/assets/122934894/b6567cfc-d10b-433a-bd4c-6e310c414832)
 
 ## Descriptions
 
