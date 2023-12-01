@@ -20,7 +20,7 @@ Welcome to the HoneyBadgersProject wiki!
 
 Meeting minutes:
 
-10/26/2023 Lab meeting canceled due to midterms. Communication could only be feasibly carried out through discord. 
+10/26/2023 Lab meeting canceled due to midterms. Communication could only be feasibly carried out through discord.
 Everyone discussed what they worked on for part 2 deadline
 Adi: Helped finish project submission for part 2 (figma).
 Fahrin: Helped do CRC cards
