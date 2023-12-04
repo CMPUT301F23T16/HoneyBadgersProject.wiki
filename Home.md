@@ -21,6 +21,7 @@ Welcome to the HoneyBadgersProject wiki!
 * ### [Meeting Minutes](https://github.com/CMPUT301F23T16/HoneyBadgersProject/wiki/Meeting-Minutes)
 
 ## Project Part 4:
+* ### [User Interface](https://github.com/CMPUT301F23T16/HoneyBadgersProject/wiki/User-Interface-diagram)
 ### Meeting Minutes:
 #### November 23, 2023:
 * Discussed task assignments and responsibilities.
