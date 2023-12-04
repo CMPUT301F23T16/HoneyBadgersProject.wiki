@@ -1,2 +1,3 @@
 - Item tag feature does not work in the addItemFragment
 - Sorting and filtering by tags sometimes crashes
+- Some filter options are not rendered properly as they run out of space on the fragment. This functionality was working earlier, so it is a matter of making the fragment scrolable
