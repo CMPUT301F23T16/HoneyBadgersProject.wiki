@@ -18,32 +18,9 @@ Welcome to the HoneyBadgersProject wiki!
 ## Project Part 3:
 * ### [UML Diagram](https://github.com/CMPUT301F23T16/HoneyBadgersProject/wiki/UML)
 * ### [User Interface](https://github.com/CMPUT301F23T16/HoneyBadgersProject/wiki/User-Interface-diagram)
-* ### [Meetings]
+* ### [Meeting Minutes](https://github.com/CMPUT301F23T16/HoneyBadgersProject/wiki/Meeting-Minutes)
 ![](https://github.com/CMPUT301F23T16/HoneyBadgersProject/blob/main/doc/class%20diagram.png)
 
-Meeting minutes:
-
-10/26/2023 Lab meeting canceled due to midterms. Communication could only be feasibly carried out through discord.
-Everyone discussed what they worked on for part 2 deadline
-Adi: Helped finish project submission for part 2 (figma).
-Fahrin: Helped do CRC cards
-Prabmehar: Helped do CRC cards
-Shahriar: Helped with UI design
-Srushti: Helped with CRC cards
-Toluwanimi: Helped with UI
-
-11/02/2023
-Project part 3 rubric was reviewed and any questions were clarified. Feedback on part 2 was clarified as well. 
-
-11/04/2023
-Discussed when everyone is planning to work on the project and assigned tasks based on that.
-Name: Timeline                    Assigned task                               Target deadline
-Adi: Early                        (List of items, total value)                (Sun EOD endofday)
-Fahrin: Early                     (Add/view/edit)                             (Mon EOD)
-Toluwa: Middle                    (sorting/filtering)                         (Thurs Lab demo)
-Shriar: Late                      (login)                                     (Thurs Lab demo)
-Srushti: Early                    (Delete function)                           (Mon EOD)
-Prabmehar:                        (sorting/filtering)                         (Thurs Lab demo)
 
 ## Project Part 4:
 ### Meeting Minutes:
