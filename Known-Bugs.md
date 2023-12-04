@@ -1,0 +1,3 @@
+- Item tag feature does not work in the addItemFragment
+- Sorting and filtering by tags sometimes crashes
+- 
