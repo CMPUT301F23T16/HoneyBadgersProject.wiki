@@ -22,5 +22,5 @@ Welcome to the HoneyBadgersProject wiki!
 
 ## Project Part 4:
 * ### [UML Diagram](https://github.com/CMPUT301F23T16/HoneyBadgersProject/wiki/UML-Diagram-Part-4)
-* ### [User Interface](https://github.com/CMPUT301F23T16/HoneyBadgersProject/wiki/User-Interface-diagram)
+* ### [Updated User Interface](https://github.com/CMPUT301F23T16/HoneyBadgersProject/wiki/Updated-User-Interface#updated-user-interface-for-project-part-4)
 * ### [Meeting Minutes](https://github.com/CMPUT301F23T16/HoneyBadgersProject/wiki/Meeting-Minutes-part-4)
