@@ -19,8 +19,6 @@ Welcome to the HoneyBadgersProject wiki!
 * ### [UML Diagram](https://github.com/CMPUT301F23T16/HoneyBadgersProject/wiki/UML)
 * ### [User Interface](https://github.com/CMPUT301F23T16/HoneyBadgersProject/wiki/User-Interface-diagram)
 * ### [Meeting Minutes](https://github.com/CMPUT301F23T16/HoneyBadgersProject/wiki/Meeting-Minutes)
-![](https://github.com/CMPUT301F23T16/HoneyBadgersProject/blob/main/doc/class%20diagram.png)
-
 
 ## Project Part 4:
 ### Meeting Minutes:
