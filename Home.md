@@ -22,21 +22,4 @@ Welcome to the HoneyBadgersProject wiki!
 
 ## Project Part 4:
 * ### [User Interface](https://github.com/CMPUT301F23T16/HoneyBadgersProject/wiki/User-Interface-diagram)
-### Meeting Minutes:
-#### November 23, 2023:
-* Discussed task assignments and responsibilities.
-#### November 30, 2023:
-* Received feedback from our TA.
-* Tested the app on an Android phone and identified areas for improvement.
-### Tasks Left to Implement:
-* User individual database
-* Tags, batch tags, and sorting & filtering by tags
-* Attach and delete photographs
-* Scanning an item and identifying it by scanning the barcode
-### Responsibilities:
-* skgandhi: Implement tags, batch tags, and sorting & filtering by tags.
-* tolugbad: Implement tags, batch tags, and sorting & filtering by tags.
-* prabhmeh: Implement the functionality to attach and delete photographs.
-* agoyal2: Assist skgandhi and tolugbad in implementing tags, batch tags, and sorting & filtering by tags. Also, responsible for debugging UI tests.
-* bushra1: Develop the functionality for scanning an item and identifying it by scanning the barcode. Also, assist agoyal2 in debugging UI tests.
-* mhossai6: Create individual databases for each user, make UI changes, and add missing javadocs.
+* ### [Meeting Minutes](https://github.com/CMPUT301F23T16/HoneyBadgersProject/wiki/Meeting-Minutes-part-4)
